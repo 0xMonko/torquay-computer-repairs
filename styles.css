@@ -213,3 +213,4 @@ details p { margin: 0 0 1.2rem; color: var(--muted); }
   .ln { animation: none; opacity: 1; }
   .caret { animation: none; }
 }
+.brand b { font-weight: 500; color: var(--muted); margin-left: .25em; }
